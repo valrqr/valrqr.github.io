@@ -212,42 +212,18 @@ footer .wrap.small{display:block;font-size:.82rem;color:var(--muted);padding-top
 
     <p class="logos-intro"><span class="fr">Je dessine moi-même le logo de chaque projet, dans Excalidraw, avec une règle : il doit raconter le projet avant même qu'on en lise la première ligne.</span><span class="en">I draw every project logo myself, in Excalidraw, with one rule: it has to tell the project's story before you read a single line.</span></p>
     <ul class="logos" aria-label="Logos des projets">
-      <li><a href="#h-sillage"><img src="img/logos/sillage.svg" width="1273" height="406" alt="SILLAGE"></a></li>
       <li><a href="#h-maintain"><img src="img/logos/maintain.png" width="1354" height="350" alt="MAINTAIN"></a></li>
+      <li><a href="#h-sillage"><img src="img/logos/sillage.svg" width="1273" height="406" alt="SILLAGE"></a></li>
       <li><a href="#h-mitoyen"><img class="sq" src="img/logos/mitoyen-icone.svg" width="432" height="408" alt="Mitoyen"></a></li>
       <li><a href="#h-tarmac"><img src="img/logos/tarmac.svg" width="1184" height="318" alt="TARMAC"></a></li>
       <li><a href="#h-goaround"><img class="wide" src="img/logos/goaround.svg" width="3736" height="583" alt="Go Around"></a></li>
       <li><img src="img/logos/rex.png" width="759" height="400" alt="REX"></li>
     </ul>
 
-    <!-- SILLAGE -->
-    <article class="feature" aria-labelledby="h-sillage">
-      <figure class="shot">
-        <a data-rough="frame" href="https://github.com/valrqr/sillage"><img src="img/sillage-dashboard.webp" width="1800" height="1016" alt="Tableau de bord Power BI SILLAGE : 197 navires, 4,60 Mt de CO2, vitesse médiane 12,4 nœuds, nuage de points vitesse et carburant par mille, liste des 4 navires à investiguer"></a>
-        <figcaption><span class="fr">Tableau de bord Power BI (Microsoft Fabric), données EU MRV 2025.</span><span class="en">Power BI dashboard (Microsoft Fabric), EU MRV 2025 data.</span></figcaption>
-      </figure>
-      <div>
-        <span class="tag" data-rough="tag"><span class="fr">MARITIME · EU MRV</span><span class="en">SHIPPING · EU MRV</span></span>
-        <h3 id="h-sillage"><img class="plogo" src="img/logos/sillage.svg" width="1273" height="406" alt="SILLAGE"></h3>
-        <p class="q">
-          <span class="fr">Que disent les déclarations d'émissions européennes de la flotte de porte-conteneurs CMA CGM ?</span>
-          <span class="en">What do EU emissions reports reveal about the CMA CGM container fleet?</span>
-        </p>
-        <ul class="nums">
-          <li><b>197</b><span class="fr">navires gérés par le groupe en 2025, comparés à plus de 2 100 porte-conteneurs</span><span class="en">group-managed ships in 2025, benchmarked against more than 2,100 container ships</span></li>
-          <li><b>−1,2 <span class="fr">nd</span><span class="en">kn</span></b><span class="fr">de vitesse médiane en un an sur 148 navires suivis, pour −2,6 % de carburant par mille</span><span class="en">median speed in one year across 148 tracked ships, with 2.6% less fuel per nautical mile</span></li>
-          <li><b>4</b><span class="fr">navires consomment au moins 15 % de plus que leurs sister-ships : à investiguer</span><span class="en">ships burn at least 15% more than their sister ships: flagged for review</span></li>
-        </ul>
-        <p class="stack"><strong>Python, BigQuery, dbt, Power BI</strong> <span class="fr">(DAX, Microsoft Fabric), 11 tests dbt</span><span class="en">(DAX, Microsoft Fabric), 11 dbt tests</span></p>
-        <div class="links"><a href="https://github.com/valrqr/sillage"><span class="fr">Lire l'analyse et le code</span><span class="en">Read the analysis and code</span></a></div>
-        <p class="note"><span class="fr">Analyse indépendante de données publiques, sans lien avec CMA CGM.</span><span class="en">Independent analysis of public data, not affiliated with CMA CGM.</span></p>
-      </div>
-    </article>
-
     <!-- MAINTAIN -->
-    <article class="feature flip" aria-labelledby="h-maintain">
+    <article class="feature" aria-labelledby="h-maintain">
       <figure class="shot">
-        <a data-rough="frame" href="https://github.com/valrqr/maintain-4000"><img src="img/maintain-carte.webp" width="1100" height="1050" loading="lazy" alt="Carte des trajectoires d'arrivée à Nice Côte d'Azur, portions en palier surlignées en bleu, concentrées au-dessus de la mer au sud-ouest de l'aéroport"></a>
+        <a data-rough="frame" href="https://github.com/valrqr/maintain-4000"><img src="img/maintain-carte.webp" width="1100" height="1050" alt="Carte des trajectoires d'arrivée à Nice Côte d'Azur, portions en palier surlignées en bleu, concentrées au-dessus de la mer au sud-ouest de l'aéroport"></a>
         <figcaption><span class="fr">319 arrivées en piste 04 et leurs paliers, positions ADS-B OpenSky.</span><span class="en">319 runway 04 arrivals and their level-offs, OpenSky ADS-B positions.</span></figcaption>
       </figure>
       <div>
@@ -265,6 +241,30 @@ footer .wrap.small{display:block;font-size:.82rem;color:var(--muted);padding-top
         <p class="stack"><strong>Python, API OpenSky, OpenAP, BigQuery, dbt</strong> <span class="fr">et tests sur trajectoires synthétiques</span><span class="en">with tests on synthetic trajectories</span></p>
         <div class="links"><a href="https://github.com/valrqr/maintain-4000"><span class="fr">Lire l'analyse et le code</span><span class="en">Read the analysis and code</span></a></div>
         <p class="note"><span class="fr">J'ai travaillé aux opérations piste de cet aéroport : ce que j'ai vu depuis le tarmac, je le mesure ici dans la donnée.</span><span class="en">I worked in airside operations at this airport: what I saw from the apron, I measure here in the data.</span></p>
+      </div>
+    </article>
+
+    <!-- SILLAGE -->
+    <article class="feature flip" aria-labelledby="h-sillage">
+      <figure class="shot">
+        <a data-rough="frame" href="https://github.com/valrqr/sillage"><img src="img/sillage-dashboard.webp" loading="lazy" width="1800" height="1016" alt="Tableau de bord Power BI SILLAGE : 197 navires, 4,60 Mt de CO2, vitesse médiane 12,4 nœuds, nuage de points vitesse et carburant par mille, liste des 4 navires à investiguer"></a>
+        <figcaption><span class="fr">Tableau de bord Power BI (Microsoft Fabric), données EU MRV 2025.</span><span class="en">Power BI dashboard (Microsoft Fabric), EU MRV 2025 data.</span></figcaption>
+      </figure>
+      <div>
+        <span class="tag" data-rough="tag"><span class="fr">MARITIME · EU MRV</span><span class="en">SHIPPING · EU MRV</span></span>
+        <h3 id="h-sillage"><img class="plogo" src="img/logos/sillage.svg" width="1273" height="406" alt="SILLAGE"></h3>
+        <p class="q">
+          <span class="fr">Que disent les déclarations d'émissions européennes de la flotte de porte-conteneurs CMA CGM ?</span>
+          <span class="en">What do EU emissions reports reveal about the CMA CGM container fleet?</span>
+        </p>
+        <ul class="nums">
+          <li><b>197</b><span class="fr">navires gérés par le groupe en 2025, comparés à plus de 2 100 porte-conteneurs</span><span class="en">group-managed ships in 2025, benchmarked against more than 2,100 container ships</span></li>
+          <li><b>−1,2 <span class="fr">nd</span><span class="en">kn</span></b><span class="fr">de vitesse médiane en un an sur 148 navires suivis, pour −2,6 % de carburant par mille</span><span class="en">median speed in one year across 148 tracked ships, with 2.6% less fuel per nautical mile</span></li>
+          <li><b>4</b><span class="fr">navires consomment au moins 15 % de plus que leurs sister-ships : à investiguer</span><span class="en">ships burn at least 15% more than their sister ships: flagged for review</span></li>
+        </ul>
+        <p class="stack"><strong>Python, BigQuery, dbt, Power BI</strong> <span class="fr">(DAX, Microsoft Fabric), 11 tests dbt</span><span class="en">(DAX, Microsoft Fabric), 11 dbt tests</span></p>
+        <div class="links"><a href="https://github.com/valrqr/sillage"><span class="fr">Lire l'analyse et le code</span><span class="en">Read the analysis and code</span></a></div>
+        <p class="note"><span class="fr">Analyse indépendante de données publiques, sans lien avec CMA CGM.</span><span class="en">Independent analysis of public data, not affiliated with CMA CGM.</span></p>
       </div>
     </article>
 
