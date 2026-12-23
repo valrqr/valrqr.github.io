@@ -141,9 +141,15 @@ footer .wrap.small{display:block;font-size:.82rem;color:var(--muted);padding-top
 .soon.small{grid-template-columns:minmax(0,5fr) minmax(0,7fr);margin-top:36px;padding:34px 40px;background:#fff}
 .soon.small .slogo{max-width:420px}
 .soon.small:not(:has(.slogo)){grid-template-columns:1fr}
+.soon.releve{margin-top:104px}
+.soon.releve + .soon{margin-top:36px}
+.soon.releve .slogo{max-width:340px}
+.soon.releve ul{margin:0 0 16px;padding-left:1.1em;font-size:.97rem}
+.soon.releve li{margin-bottom:4px}
 
 @media (max-width:900px){
   .soon{grid-template-columns:1fr;gap:26px;padding:30px 24px}
+  .soon.small{grid-template-columns:1fr;padding:30px 24px}.soon.releve .slogo{max-width:220px}
   .logos{gap:22px 30px}.logos img{height:48px}.logos img.sq{height:66px}
   .hero-grid,.feature,.feature.flip,.path{grid-template-columns:1fr;gap:30px}
   .portrait-wrap{order:-1}
@@ -296,6 +302,25 @@ footer .wrap.small{display:block;font-size:.82rem;color:var(--muted);padding-top
         <div class="links"><a href="https://github.com/valrqr/data-portfolio/tree/main/Data%20-%20Portfolio%20formation/Projet%20Fin%20de%20Formation"><span class="fr">Voir le projet</span><span class="en">See the project</span></a></div>
       </article>
     </div>
+
+    <!-- RELÈVE (en service, version publique anonymisée) -->
+    <article class="soon small releve" data-rough="box" aria-labelledby="h-releve">
+      <img class="slogo" src="img/logos/releve.png" width="1154" height="345" alt="" loading="lazy">
+      <div>
+        <span class="tag" data-rough="tag"><span class="fr">EN SERVICE · AIDE À DOMICILE</span><span class="en">IN USE · HOME CARE</span></span>
+        <h3 id="h-releve"><span class="vh">Relève : </span><span class="fr">Un outil sur mesure pour le quotidien à domicile</span><span class="en">A custom-built tool for everyday life at home</span></h3>
+        <p><span class="fr">Quand des auxiliaires de vie, une infirmière et la famille se relaient chez une personne aidée, l'information s'éparpille. Relève la rassemble et la tient à jour toute seule, toutes les heures :</span><span class="en">When home carers, a nurse and the family take turns at someone's home, information gets scattered. Relève brings it together and keeps it up to date on its own, every hour:</span></p>
+        <ul>
+          <li><span class="fr">le planning des intervenants, lu dans le PDF envoyé par le service et versé dans un agenda partagé ;</span><span class="en">the carers' schedule, read from the PDF sent by the agency and loaded into a shared calendar;</span></li>
+          <li><span class="fr">le stock de médicaments estimé, avec une alerte avant la rupture ou la fin d'une ordonnance ;</span><span class="en">an estimated medicine stock, with an alert before running out or before a prescription ends;</span></li>
+          <li><span class="fr">une page du jour ouverte par QR code : passages, tâches, météo pour le linge, mot laissé à l'intervenant suivant ;</span><span class="en">a daily page opened by QR code: visits, tasks, a laundry weather alert, a note left for the next carer;</span></li>
+          <li><span class="fr">des menus proposés selon les goûts de chacun, et la liste de courses du drive triée par rayon.</span><span class="en">menus suggested from each person's tastes, and the grocery list for online ordering, sorted by aisle.</span></li>
+        </ul>
+        <p class="stack"><strong>Python, GitHub Actions, API Google (Sheets, Forms, Docs, Agenda), Open-Meteo</strong> <span class="fr">· aucun serveur, rien à installer</span><span class="en">· no server, nothing to install</span></p>
+        <div class="links"><a href="https://github.com/valrqr/releve-public"><span class="fr">Voir la version publique</span><span class="en">See the public version</span></a></div>
+        <p class="note"><span class="fr">Version publique anonymisée et libre (MIT) : n'importe quelle famille peut la reprendre et l'adapter.</span><span class="en">Anonymised, open-source public version (MIT): any family can reuse and adapt it.</span></p>
+      </div>
+    </article>
 
     <!-- TARMAC (en construction) -->
     <article class="soon" aria-labelledby="h-tarmac">
