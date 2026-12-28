@@ -87,6 +87,37 @@ section{padding:88px 0 0}
 .stack strong{color:var(--ink);font-weight:700}
 .links{display:flex;flex-wrap:wrap;gap:12px 22px;font-weight:700}
 .note{font-size:.86rem;color:var(--muted);margin-top:16px}
+.feature.has-deep{margin-bottom:32px}
+.deep{margin:0 0 96px}
+.deep summary{display:inline-block;cursor:pointer;list-style:none;font:700 1rem/1.3 var(--text);padding:13px 18px}
+.deep summary::-webkit-details-marker{display:none}
+.deep summary::before{content:"+ ";color:var(--orange-ink)}
+.deep[open] summary::before{content:"\2212  "}
+.deep .body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start;margin-top:34px}
+.chapters{list-style:none;margin:0;padding:0;counter-reset:ch}
+.chapters li{padding:14px 0;border-bottom:1px dashed var(--line,#d0d0d0)}
+.chapters li:first-child{padding-top:0}
+.chapters .k{display:block;font:700 .82rem/1.2 var(--text);color:var(--muted);letter-spacing:.02em}
+.chapters b{display:block;font-weight:800;margin:4px 0 4px}
+.chapters span.r{font-size:.95rem;line-height:1.5}
+.deep figure{margin:0}
+.deep figure img{width:100%;height:auto;display:block}
+.deep figcaption{font-size:.86rem;color:var(--muted);margin-top:10px}
+.descent{width:290px;margin:26px 0 0}
+.descent svg{width:100%;height:auto;display:block;overflow:visible}
+.descent .grid{stroke:var(--dots,#d8d8d8);stroke-width:1}
+.descent .cdo{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-dasharray:5 6;opacity:.55}
+.descent .lvl{fill:none;stroke:var(--orange);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:0}
+.descent.play .lvl{animation:draw 2.6s ease-in-out both}
+.descent.play .lbl{animation:show .5s 1.2s both}
+@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+.descent text{font:700 11px/1 var(--text);fill:var(--muted)}
+.descent text.lbl{fill:var(--orange-ink);font-size:12px}
+.descent figcaption{font-size:.86rem;line-height:1.45;color:var(--muted);margin-top:8px}
+.descent button{font:700 .86rem/1 var(--text);color:var(--ink);background:none;border:0;padding:0;margin-top:8px;cursor:pointer;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:4px}
+.descent button:hover{color:var(--orange-ink)}
+@media (prefers-reduced-motion:reduce){.descent.play .lvl,.descent.play .lbl{animation:none}}
 
 .more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
 .more article h3{font-size:1.45rem;margin:14px 0 8px}
@@ -153,6 +184,8 @@ footer .wrap.small{display:block;font-size:.82rem;color:var(--muted);padding-top
   .logos{gap:22px 30px}.logos img{height:48px}.logos img.sq{height:66px}
   .hero-grid,.feature,.feature.flip,.path{grid-template-columns:1fr;gap:30px}
   .portrait-wrap{order:-1}
+  .descent{display:none}
+  .deep .body{grid-template-columns:1fr;gap:30px}
   .portrait{width:140px;margin:8px 0 0}
     .feature.flip .shot{order:0}
   .more{grid-template-columns:1fr;gap:60px}
@@ -197,13 +230,29 @@ footer .wrap.small{display:block;font-size:.82rem;color:var(--muted);padding-top
       <li><span class="fr"><strong>12 ans</strong> d'opérations aéroportuaires et portuaires</span><span class="en"><strong>12 years</strong> in airport and port operations</span></li>
       <li><strong>BigQuery, dbt, Power BI, Python</strong></li>
       <li><span class="fr">Ouvert à : <strong>France, Genève, Luxembourg, télétravail</strong></span><span class="en">Open to: <strong>France, Geneva, Luxembourg, remote</strong></span></li>
+      <li><span class="fr">Anglais : <strong>TOEIC 990/990</strong></span><span class="en">English: <strong>TOEIC 990/990</strong></span></li>
     </ul>
     <div class="cta">
-      <a class="btn primary" data-rough="solid" href="#projets"><span class="fr">Voir les projets</span><span class="en">See the projects</span></a>
+      <a class="btn primary" data-rough="solid" href="#maintain"><span class="fr">Découvrir MAINTAIN</span><span class="en">Explore MAINTAIN</span></a>
+      <a class="btn fr" data-rough="box" href="cv/CV-Valentin-Rouquier-FR.pdf" download><span>Télécharger le CV</span></a><a class="btn en" data-rough="box" href="cv/Resume-Valentin-Rouquier-EN.pdf" download><span>Download my resume</span></a>
       <a class="btn" data-rough="box" href="mailto:val.rouquier@gmail.com"><span class="fr">Me contacter</span><span class="en">Get in touch</span></a>
     </div>
     </div>
-    <div class="portrait-wrap"><figure class="portrait" data-rough="frame"><img src="img/valentin.webp" width="640" height="640" alt="Portrait dessiné de Valentin Rouquier"></figure></div>
+    <div class="portrait-wrap"><figure class="portrait" data-rough="frame"><img src="img/valentin.webp" width="640" height="640" alt="Portrait dessiné de Valentin Rouquier"></figure>
+      <figure class="descent play" id="descent">
+        <svg viewBox="0 0 290 160" role="img" aria-labelledby="descent-t">
+          <title id="descent-t">Deux descentes vers Nice : l'une continue, l'autre avec un palier à 4 000 ft</title>
+          <line class="grid" x1="6" y1="96" x2="284" y2="96" stroke-dasharray="2 5"/>
+          <path d="M6 141 C 80 140, 180 141, 284 140" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M246 140.5 L 284 140" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+          <path class="cdo" d="M8 14 C 70 40, 150 90, 250 139"/>
+          <path class="lvl" pathLength="100" d="M8 14 C 30 30, 60 70, 92 95 C 96 97, 100 97, 106 96.5 L 164 97 C 172 97.5, 178 99, 186 104 C 210 118, 232 130, 250 139"/>
+          <text class="lbl" x="112" y="113">4 000 ft</text>
+          <text x="250" y="156">LFMN</text>
+        </svg>
+        <figcaption><span class="fr">En pointillés, une descente continue ; en orange, la même avec un palier. MAINTAIN mesure ces paliers.</span><span class="en">Dashed: a continuous descent. Orange: the same one with a level-off. MAINTAIN measures those level-offs.</span></figcaption>
+        <button type="button" id="descent-replay"><span class="fr">Rejouer</span><span class="en">Replay</span></button>
+      </figure></div>
     </div>
   </div>
 </header>
@@ -227,7 +276,7 @@ footer .wrap.small{display:block;font-size:.82rem;color:var(--muted);padding-top
     </ul>
 
     <!-- MAINTAIN -->
-    <article class="feature" aria-labelledby="h-maintain">
+    <article class="feature has-deep" id="maintain" aria-labelledby="h-maintain">
       <figure class="shot">
         <a data-rough="frame" href="https://github.com/valrqr/maintain-4000"><img src="img/maintain-carte.webp" width="1100" height="1050" alt="Carte des trajectoires d'arrivée à Nice Côte d'Azur, portions en palier surlignées en bleu, concentrées au-dessus de la mer au sud-ouest de l'aéroport"></a>
         <figcaption><span class="fr">319 arrivées en piste 04 et leurs paliers, positions ADS-B OpenSky.</span><span class="en">319 runway 04 arrivals and their level-offs, OpenSky ADS-B positions.</span></figcaption>
@@ -249,6 +298,22 @@ footer .wrap.small{display:block;font-size:.82rem;color:var(--muted);padding-top
         <p class="note"><span class="fr">J'ai travaillé aux opérations piste de cet aéroport : ce que j'ai vu depuis le tarmac, je le mesure ici dans la donnée.</span><span class="en">I worked in airside operations at this airport: what I saw from the apron, I measure here in the data.</span></p>
       </div>
     </article>
+    <details class="deep">
+      <summary data-rough="box"><span class="fr">Les 5 chapitres et l'architecture</span><span class="en">The 5 chapters and the architecture</span></summary>
+      <div class="body">
+        <ol class="chapters">
+          <li><span class="k"><span class="fr">Chapitre 1</span><span class="en">Chapter 1</span></span><b><span class="fr">Les paliers en descente</span><span class="en">Descent level-offs</span></b><span class="r"><span class="fr">427 paliers sur 385 arrivées&nbsp;; 35 % d'entre eux concentrent 80 % du carburant en jeu.</span><span class="en">427 level-offs across 385 arrivals; 35% of them account for 80% of the fuel at stake.</span></span></li>
+          <li><span class="k"><span class="fr">Chapitre 2</span><span class="en">Chapter 2</span></span><b><span class="fr">Nice face à l'Europe</span><span class="en">Nice vs Europe</span></b><span class="r"><span class="fr">3ᵉ sur 84 aéroports pour le temps en palier sous 7 000 ft, et une mesure ADS-B validée face à EUROCONTROL.</span><span class="en">3rd of 84 airports for level time below 7,000 ft, and an ADS-B measurement validated against EUROCONTROL.</span></span></li>
+          <li><span class="k"><span class="fr">Chapitre 2.1</span><span class="en">Chapter 2.1</span></span><b><span class="fr">Qui fait mieux, et comment&nbsp;?</span><span class="en">Who does better, and how?</span></b><span class="r"><span class="fr">Seul aéroport de province où la descente continue recule (30,9 → 27,8 %)&nbsp;; ce que font Orly, Oslo et Lisbonne.</span><span class="en">The only French regional airport where continuous descent is declining (30.9 → 27.8%); what Orly, Oslo and Lisbon do.</span></span></li>
+          <li><span class="k"><span class="fr">Chapitre 2.2</span><span class="en">Chapter 2.2</span></span><b>Go around, maintain 3000 ft</b><span class="r"><span class="fr">3,7 remises de gaz pour 1 000 arrivées, 4 fois plus en piste 22&nbsp;; environ 540 kg de carburant chacune.</span><span class="en">3.7 go-arounds per 1,000 arrivals, 4 times more on runway 22; about 540 kg of fuel each.</span></span></li>
+          <li><span class="k"><span class="fr">Chapitre 2.3</span><span class="en">Chapter 2.3</span></span><b><span class="fr">MAINTAIN vu par un safety officer</span><span class="en">MAINTAIN seen by a safety officer</span></b><span class="r"><span class="fr">11 dangers, 4 indicateurs de qualité avec seuils d'alerte, 12 erreurs du projet analysées en Just Culture.</span><span class="en">11 hazards, 4 data-quality indicators with alert levels, 12 project errors analysed in a Just Culture spirit.</span></span></li>
+        </ol>
+        <figure>
+          <a href="img/maintain-architecture.webp"><img src="img/maintain-architecture.webp" width="1800" height="1498" loading="lazy" alt="Architecture de MAINTAIN : trois chaînes de traitement (paliers, comparaisons européennes, remises de gaz), une branche BigQuery et dbt, et une bande qualité et sécurité"></a>
+          <figcaption><span class="fr">L'architecture du projet : trois chaînes de traitement et une bande qualité et sécurité.</span><span class="en">The project architecture: three processing chains and a quality and safety band.</span></figcaption>
+        </figure>
+      </div>
+    </details>
 
     <!-- SILLAGE -->
     <article class="feature flip" aria-labelledby="h-sillage">
@@ -464,6 +529,10 @@ footer .wrap.small{display:block;font-size:.82rem;color:var(--muted);padding-top
   (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(draw);
   window.addEventListener('load',draw);
 })();
+</script>
+<script>
+(function(){var f=document.getElementById('descent'),b=document.getElementById('descent-replay');
+if(!f||!b)return;b.addEventListener('click',function(){f.classList.remove('play');void f.offsetWidth;f.classList.add('play');});})();
 </script>
 </body>
 </html>
